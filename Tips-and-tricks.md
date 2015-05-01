@@ -18,7 +18,7 @@ ffplay -f lavfi 'movie=their.webm,crop=w=iw/2:x=0[their];
 ```
 
 Demo (our video at right, their at left):
-![](http://dump.bitcheese.net/images/ukojoha/compare1.png)
+[![](http://dump.bitcheese.net/images/ukojoha/compare1.png)](http://dump.bitcheese.net/images/ukojoha/compare1.png)
 
 This command can be easily tuned to compare video with the different resolutions or to apply some other filters. You got the idea.
 
@@ -40,4 +40,10 @@ ffplay -f lavfi "movie=our.webm,$(t OUR 5 5 20 red),
 ```
 
 Demo (our video at the left, their at right):
-![](http://dump.bitcheese.net/images/odatuwi/compare2.png)
+[![](http://dump.bitcheese.net/images/odatuwi/compare2.png)](http://dump.bitcheese.net/images/odatuwi/compare2.png)
+
+#### Other
+
+* [FFmpeg filtering guide](https://trac.ffmpeg.org/wiki/FilteringGuide)
+* [Fancy filtering examples](https://trac.ffmpeg.org/wiki/FancyFilteringExamples)
+* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss`
