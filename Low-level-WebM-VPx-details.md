@@ -10,7 +10,9 @@
 * https://www.ietf.org/proceedings/85/slides/slides-85-videocodec-4.pdf
 * http://www.slideshare.net/pfleidi/the-vp8-video-codec
 * http://www.slideshare.net/DSPIP/google-vp8
+* https://blogs.gnome.org/rbultje/2014/02/22/the-worlds-fastest-vp9-decoder-ffvp9/
 * http://streamingcodecs.blogspot.com/2014/01/vp9-video-codec.html
+* http://x264dev.multimedia.cx/archives/499
 
 ### Related
 
