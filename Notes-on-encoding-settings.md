@@ -13,7 +13,7 @@ Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/19
 
 #### threads
 
-g_threads [set to 0 by default](#Defaults) with FFmpeg and encoder uses only single thread even with VP8/tile-columns in VP9. You need to manually raise it.
+g_threads [set to 0 by default](#defaults) with FFmpeg, and so encoder uses only single thread even with VP8/tile-columns in VP9. You need to manually raise its value.
 
 #### static-thresh, aq-mode
 
