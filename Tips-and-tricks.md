@@ -20,7 +20,7 @@ ffplay -f lavfi 'movie=their.webm,crop=w=iw/2:x=0[their];
 Demo (our video at right, their at left):
 [![](http://dump.bitcheese.net/images/ukojoha/compare1.png)](http://dump.bitcheese.net/images/ukojoha/compare1.png)
 
-This command can be easily tuned to compare video with the different resolutions or to apply some other filters. You got the idea.
+This command can be easily tuned to compare videos with the different resolutions or to apply some other filters. You got the idea.
 
 #### Print video stats
 
@@ -39,7 +39,7 @@ ffplay -f lavfi "movie=our.webm,$(t OUR 5 5 20 red),
                  [their][our]overlay"
 ```
 
-Demo (our video at the left, their at right):
+Demo (our video at left, their at right):
 [![](http://dump.bitcheese.net/images/odatuwi/compare2.png)](http://dump.bitcheese.net/images/odatuwi/compare2.png)
 
 #### Other
