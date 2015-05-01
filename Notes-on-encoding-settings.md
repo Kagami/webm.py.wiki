@@ -1,4 +1,4 @@
-### GOP
+#### GOP
 
 `ffmpeg -c:v libvpx-vp9` would use kf_mode=audo and kf_max_dist=9999 (infinite) by default which means if you source is mostly static, you will have only one keyframe for the entire video.
 * use `ffmpeg -loglevel debug` in encoding command to check the actual settings
@@ -6,3 +6,16 @@
 * default values of kf_max_dist and kf_mode: [vp9_cx_iface.c](https://chromium.googlesource.com/webm/libvpx/+/master/vp9/vp9_cx_iface.c#1486)
 * [docs on vpxenc CLI tool](http://www.webmproject.org/docs/encoder-parameters/#4-key-frame-spacing)
 * [slices on VP9](http://files.meetup.com/9842252/Overview-VP9.pdf), page 36
+
+#### Defaults
+
+These are the defaults when using ffmpeg with libvpx 1.4.0:
+* g_threads=0
+* quality=good (deadline=1000000)
+* cpu-used=1 (-cpu-used = -speed)
+* frame-parallel=1
+* tile-columns=6
+* auto-alt-ref=1
+* lag-in-frames=15
+* aq-mode=0
+* kf_max_dist=9999 (-g)
