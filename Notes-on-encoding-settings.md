@@ -39,6 +39,6 @@ These are the defaults when using ffmpeg with libvpx 1.4.0:
 
 #### Other
 
-* [Documentation on vpxenc CLI](http://www.webmproject.org/docs/encoder-parameters/)
+* [Documentation on vpxenc CLI](http://www.webmproject.org/docs/encoder-parameters/), examples of VP8 encoding parameters
 * [Documentation on codec control options](http://www.webmproject.org/docs/webm-sdk/group__vp8__encoder.html#ga6deae3d561c838952552c3d3756322ec)
 * [Documentation on token-parts](http://www.webmproject.org/docs/encoder-parameters/#6-multi-threaded-encode-and-decode), [set to log2(-slices)](https://git.videolan.org/?p=ffmpeg.git;a=blob;f=libavcodec/libvpxenc.c;h=c2408a51742135ae466f18db79ebf7467a28efad;hb=b410c69fb66688f3e7c8bb40aca201079b206bd9#l531) from FFmpeg, [0 by default](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp8/vp8_cx_iface.c#59) (VP8 only)
