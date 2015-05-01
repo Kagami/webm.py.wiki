@@ -1,5 +1,3 @@
-# Notes on encoding settings
-
 ### GOP
 
 `ffmpeg -c:v libvpx-vp9` would use kf_mode=audo and kf_max_dist=9999 (infinite) by default which means if you source is mostly static, you will have only one keyframe for the entire video.
