@@ -1,11 +1,19 @@
+#### General information
+
+* [Official wiki](http://wiki.webmproject.org/)
+* WebM container documentation: [\[1\]](http://www.webmproject.org/docs/container/), [\[2\]](http://wiki.webmproject.org/webm-metadata/global-metadata), [\[3\]](http://wiki.webmproject.org/webm-metadata/temporal-metadata/webvtt-in-webm)
+* [Official VP9 encoding guide](http://wiki.webmproject.org/ffmpeg/vp9-encoding-guide) (uses a bit strange settings, see [notes](Notes-on-encoding-settings) for details)
+* [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9) (a bit outdated)
+* [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8) (a bit outdated)
+* [Repo and wiki with lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
+* [Introduction into WebM/VP9 from Google](https://www.youtube.com/watch?v=K6JshvblIcM)
+* [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
+
+#### WebM tools
+
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
-* [Repo and wiki with lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), has option to split input file by keyframes to significantly speedup VP9 encoding
 * [WebM encoder in C# with GUI](https://github.com/nixxquality/WebMConverter)
 * [Another WebM encoder in C# with GUI](https://github.com/Wsheerio/webmConverter)
 * [Script to cut & encode clips from mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
-* [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9)
-* [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
-* [Introduction into WebM/VP9 from Google](https://www.youtube.com/watch?v=K6JshvblIcM)
-* [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
