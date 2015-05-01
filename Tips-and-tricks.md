@@ -1,5 +1,3 @@
-# Tips and tricks
-
 ### Print info on all key frames in the video
 
 ```bash
