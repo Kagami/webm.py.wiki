@@ -11,6 +11,10 @@
 
 Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: frame-parallel should be disabled since libvpx 1.4.0, tile-columns migth slightly affect output quality but it's the only mechanism to provide multithread encoding.
 
+#### threads
+
+g_threads [set to 0 by default](#Defaults) with FFmpeg and encoder uses only single thread even with VP8/tile-columns in VP9. You need to manually raise it.
+
 #### static-thresh, aq-mode
 
 * static-thresh might help if your video is mostly static: [\[1\]](http://www.webmproject.org/docs/encoder-parameters/#8-video-conferencing), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/d36852b702e6726db57cabe19e47d9aaa18c3ecb)
