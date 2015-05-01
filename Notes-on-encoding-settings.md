@@ -23,3 +23,14 @@ These are the defaults when using ffmpeg with libvpx 1.4.0:
 * lag-in-frames=15
 * aq-mode=0
 * kf_max_dist=9999 (-g)
+
+#### static-thresh, aq-mode
+
+* [Documentaton on -static-thresh option](https://chromium.googlesource.com/webm/libvpx/+/d36852b702e6726db57cabe19e47d9aaa18c3ecb)
+* [Documentation on -aq-mode option](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2404)
+
+#### Other
+
+* Defaults in FFmpeg: [libvpxen.c](https://git.videolan.org/?p=ffmpeg.git;a=blob;f=libavcodec/libvpxenc.c;h=c2408a51742135ae466f18db79ebf7467a28efad;hb=02001ada5cdd1d8b884141134ceb5c8607fa05f7#l876)
+* Defaults in libvpx: [[1]](https://chromium.googlesource.com/webm/libvpx/+/master/vp9/vp9_cx_iface.c#48), [[2]](https://chromium.googlesource.com/webm/libvpx/+/master/vp9/vp9_cx_iface.c#1440)
+* [Documentation on vpxenc CLI](http://www.webmproject.org/docs/encoder-parameters/)
