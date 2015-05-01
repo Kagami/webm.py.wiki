@@ -1,0 +1,17 @@
+### Documentation
+
+* [VP9 Bitstream RFC draft](https://tools.ietf.org/html/draft-grange-vp9-bitstream-00)
+* [VP8 data format RFC](https://tools.ietf.org/html/rfc6386)
+* [High-level overview of VP9 technical details](http://forum.doom9.org/showthread.php?t=168947)
+
+### Slides/blog posts
+
+* http://files.meetup.com/9842252/Overview-VP9.pdf
+* https://www.ietf.org/proceedings/85/slides/slides-85-videocodec-4.pdf
+* http://www.slideshare.net/pfleidi/the-vp8-video-codec
+* http://www.slideshare.net/DSPIP/google-vp8
+* http://streamingcodecs.blogspot.com/2014/01/vp9-video-codec.html
+
+### Related
+
+* [Motion Estimation and Intra Frame Prediction in H.264/AVC Encoder](http://courses.cs.washington.edu/courses/csep590a/07au/lectures/rahullarge.pdf)
