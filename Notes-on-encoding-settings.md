@@ -7,6 +7,10 @@
 * [docs on vpxenc CLI tool](http://www.webmproject.org/docs/encoder-parameters/#4-key-frame-spacing)
 * [slices on VP9](http://files.meetup.com/9842252/Overview-VP9.pdf), page 36
 
+#### frame-parallel, tile-columns
+
+Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: frame-parallel should be disabled since libvpx 1.4.0, tile-columns migth slightly affect output quality but it's the only mechanism to provide multithread encoding.
+
 #### Defaults
 
 These are the defaults when using ffmpeg with libvpx 1.4.0:
