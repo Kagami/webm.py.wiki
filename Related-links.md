@@ -14,6 +14,6 @@
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), has option to split input file by keyframes to significantly speedup VP9 encoding
+* [Script to cut & encode clips from mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [WebM encoder in C# with GUI](https://github.com/nixxquality/WebMConverter)
 * [Another WebM encoder in C# with GUI](https://github.com/Wsheerio/webmConverter)
-* [Script to cut & encode clips from mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
