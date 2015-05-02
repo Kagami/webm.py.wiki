@@ -46,4 +46,4 @@ Demo (our video at left, their at right):
 
 * [FFmpeg filtering guide](https://trac.ffmpeg.org/wiki/FilteringGuide)
 * [Fancy filtering examples](https://trac.ffmpeg.org/wiki/FancyFilteringExamples)
-* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss`
+* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss` (Use `-sn` to remove the softsub track in order to play it in browsers)
