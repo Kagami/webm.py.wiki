@@ -9,6 +9,11 @@ ffprobe -v quiet -show_frames file.webm |\
 
 It may be useful if you encode a mostly static video (see note on [GOP](Notes-on-encoding-settings#gop)): it should be only one keyframe for the entire timeline. You may also tune some regexps above or apply `wc -l` at the end to see other video stats.
 
+Or with `webm_info` tool (grab it [here](https://chromium.googlesource.com/webm/webm-tools/+/master/webm_info/)):
+```bash
+webm_info -i file.webm -all -noaudio | grep key:1
+```
+
 #### Compare two videos side by side
 
 You can compare two videos of the same size while watching them easily with ffplay. Example command:
@@ -46,4 +51,4 @@ Demo (our video at left, their at right):
 
 * [FFmpeg filtering guide](https://trac.ffmpeg.org/wiki/FilteringGuide)
 * [Fancy filtering examples](https://trac.ffmpeg.org/wiki/FancyFilteringExamples)
-* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss` (Use `-sn` to remove the softsub track in order to play it in browsers)
+* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss` (use `-sn` to remove the softsub track in order to play it in browsers: Firefox per May 2015 still can't play WebM video with included WebVTT stream)
