@@ -2,7 +2,7 @@
 
 * [VP9 bitstream RFC draft](https://tools.ietf.org/html/draft-grange-vp9-bitstream-00)
 * [VP8 data format RFC](https://tools.ietf.org/html/rfc6386)
-* [High-level overview of VP9 technical details](http://forum.doom9.org/showthread.php?t=168947)
+* [Overview of VP9 technical details](http://forum.doom9.org/showthread.php?t=168947)
 
 ### Slides/blog posts
 
