@@ -9,7 +9,7 @@
 
 #### frame-parallel, tile-columns
 
-Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: frame-parallel should be disabled since libvpx 1.4.0, tile-columns migth slightly affect output quality but it's the only mechanism in VP9 to provide multithread encoding.
+Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: frame-parallel should be disabled since libvpx 1.4.0, tile-columns might slightly affect output quality but it's the only mechanism in VP9 to provide multithread encoding.
 
 #### threads
 
@@ -35,7 +35,7 @@ These are the defaults when using ffmpeg with libvpx 1.4.0:
 * frame-parallel=1
 * tile-columns=6
 * auto-alt-ref=1
-* lag-in-frames=15
+* lag-in-frames=25
 * aq-mode=0
 * kf_max_dist=9999 (-g)
 
