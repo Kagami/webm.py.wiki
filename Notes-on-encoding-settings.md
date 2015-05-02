@@ -1,6 +1,6 @@
 #### GOP
 
-`ffmpeg -c:v libvpx-vp9` would use kf_max_dist=9999 (infinite) and kf_mode=auto by default which means if your source is mostly static, you will have only one keyframe for the entire video. Otherwise it uses the default setting of one keyframe every 5 seconds. 
+`ffmpeg -c:v libvpx-vp9` would use kf_max_dist=9999 (infinite) and kf_mode=auto by default which means if your source is mostly static, you will have only one keyframe for the entire video; vpxenc CLI tool [uses max keyframe interval of 5 seconds](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vpxenc.c#1294) by default
 * Use `ffmpeg -loglevel debug` in encoding command to check the actual settings
 * Passing gop_size (-g) from ffmpeg: [libvpxenc.c](https://git.videolan.org/?p=ffmpeg.git;a=blob;f=libavcodec/libvpxenc.c;h=c2408a51742135ae466f18db79ebf7467a28efad;hb=02001ada5cdd1d8b884141134ceb5c8607fa05f7#l458)
 * Default values of kf_max_dist and kf_mode: [vp9_cx_iface.c](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/vp9_cx_iface.c#1486)
@@ -22,7 +22,7 @@ Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/19
 
 #### Profiles, transparency
 
-* Current state of VP9 profiles in libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/5926e7c0e8b3822e50b0a85ff7d59bc75b7ac4ee), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/common/vp9_enums.h#28); summary: no alpha, support for different chroma subsamplings, support for higher bit depths, but other decoders (e.g. ffvp9) can't play it. Firefox 38 on Windows seems to be able to play higher chroma subsamplings with minimal errors.
+* Current state of VP9 profiles in libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/5926e7c0e8b3822e50b0a85ff7d59bc75b7ac4ee), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/common/vp9_enums.h#28); summary: no alpha, support for different chroma subsamplings, support for higher bit depths, but some other decoders (e.g. ffvp9) can't play it (Firefox 38 on Windows seems to be able to play higher chroma subsamplings with minimal errors)
 * Current state of VP8 alpha: [\[1\]](https://ffmpeg.org/pipermail/ffmpeg-user/2014-January/019283.html), [\[2\]](http://wiki.webmproject.org/alpha-channel); summary: you can encode video with alpha channel with libvpx (-pix_fmt +yuva420p) but only Chrome can play this
 
 #### Defaults
@@ -37,11 +37,9 @@ These are the defaults when using ffmpeg with libvpx 1.4.0:
 * auto-alt-ref=1
 * lag-in-frames=25
 * aq-mode=0
-* kf_max_dist=9999 (-g) *
+* kf_max_dist=9999 (-g)
 
 References: FFmpeg: [libvpxen.c](https://git.videolan.org/?p=ffmpeg.git;a=blob;f=libavcodec/libvpxenc.c;h=c2408a51742135ae466f18db79ebf7467a28efad;hb=02001ada5cdd1d8b884141134ceb5c8607fa05f7#l876), libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/vp9_cx_iface.c#48), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/vp9_cx_iface.c#1440).
-
-\*(Auto set to 5 seconds for videos with normal motion)
 
 #### Other
 
