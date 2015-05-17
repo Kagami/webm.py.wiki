@@ -11,7 +11,8 @@ It may be useful if you encode a mostly static video (see note on [GOP](Notes-on
 
 Alternatively, if you want only to count number of key frames:
 ```bash
-ffprobe -v quiet -show_frames -select_streams v file.webm | grep -c key_frame=1
+ffprobe -v quiet -show_frames -select_streams v file.webm |\
+  grep -c key_frame=1
 ```
 
 Or with `webm_info` tool (grab it [here](https://chromium.googlesource.com/webm/webm-tools/+/master/webm_info/)):
