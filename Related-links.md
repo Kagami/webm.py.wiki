@@ -17,3 +17,6 @@
 * [Script to cut & encode clips from mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [WebM encoder in C# with GUI](https://github.com/nixxquality/WebMConverter)
 * [Another WebM encoder in C# with GUI](https://github.com/Wsheerio/webmConverter)
+* [Various WebM tools by the libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
+* [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
+* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
