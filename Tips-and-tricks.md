@@ -17,7 +17,7 @@ ffprobe -v quiet -show_frames -select_streams v file.webm |\
 
 Or with `webm_info` tool (grab it [here](https://chromium.googlesource.com/webm/webm-tools/+/master/webm_info/)):
 ```bash
-webm_info -i file.webm -all -noaudio | grep key:1
+webm_info -i file.webm -all -noaudio | grep -c key:1
 ```
 
 #### Compare two videos side by side
