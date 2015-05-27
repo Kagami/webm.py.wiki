@@ -22,7 +22,7 @@ webm_info -i file.webm -all -noaudio | grep -c key:1
 
 #### Compare two videos side by side
 
-You can compare two videos of the same size while watching them easily with ffplay. Example command:
+You can compare two videos of the same size while watching them with ffplay. Example command:
 ```bash
 ffplay -f lavfi 'movie=their.webm,crop=w=iw/2:x=0[their];
                  movie=our.webm[our];[our][their]overlay'
