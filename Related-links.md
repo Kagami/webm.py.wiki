@@ -6,7 +6,7 @@
 * [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9)
 * [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
 * [Repo and wiki with lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
-* [Introduction into WebM/VP9 from Google](https://www.youtube.com/watch?v=K6JshvblIcM)
+* [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 * [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
 
 #### WebM tools
