@@ -26,7 +26,7 @@
 
 ##### GUI
 
-* [Script to cut & encode clips from mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
+* [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [WebM encoder in C#](https://github.com/nixxquality/WebMConverter)
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
