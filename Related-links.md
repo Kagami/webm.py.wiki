@@ -6,6 +6,7 @@
 * [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9)
 * [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
 * [Repo and wiki with lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
+* [4chan/8chan wiki on WebM](https://wiki.installgentoo.com/index.php/WebM)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 * [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
 
@@ -32,3 +33,4 @@
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [Qt WebM extracter from YouTube in C++](https://github.com/solusipse/web-to-webm)
+* [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam/)
