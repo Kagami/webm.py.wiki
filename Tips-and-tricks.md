@@ -37,7 +37,7 @@ This command can be easily tuned to compare videos with the different resolution
 
 You can also draw some video stats at the screen:
 ```bash
-t(){echo "drawtext=x=$2:y=$3:fontsize=${4:-15}:fontcolor=${5:-white}:borderw=1:text='$1'"}
+t(){ echo "drawtext=x=$2:y=$3:fontsize=${4:-15}:fontcolor=${5:-white}:borderw=1:text='$1'"; }
 ffplay -f lavfi "movie=our.webm,$(t OUR 5 5 20 red),
                  $(t 'Time\: %{pts\:hms}' 5 30),
                  $(t 'Frame number\: %{n}' 5 45),
