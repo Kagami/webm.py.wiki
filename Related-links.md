@@ -24,7 +24,7 @@
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
 * [WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
-* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
+* [CLI WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 
 ##### GUI
 
