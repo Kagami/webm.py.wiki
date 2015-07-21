@@ -23,7 +23,9 @@
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
 * [WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
+* [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq)
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
+* [Another WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
 * [CLI WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 
 ##### GUI
