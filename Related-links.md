@@ -19,11 +19,11 @@
 * [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
-* [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), has option to split input file into parts and encode them separately to speedup VP9 encoding
+* [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), can split input file into parts and encode them separately to speedup VP9 encoding
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
 * [WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
-* [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq), has option to split input file into parts and encode them separately to speedup VP9 encoding
+* [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq), can split input file into parts and encode them separately to speedup VP9 encoding
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Another WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
 * [CLI WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
