@@ -40,7 +40,7 @@
 
 ##### Nonfree
 
+* [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
 * [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder), can debug and stress test VP9, shareware
-* [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
