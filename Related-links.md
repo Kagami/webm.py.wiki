@@ -66,6 +66,7 @@
 * https://8archive.moe/a/thread/87963/
 * https://8archive.moe/a/thread/71364/
 * https://8archive.moe/a/thread/53824/
+* https://archive.is/GLNw1
 
 ##### 2ch.hk (russian)
 
