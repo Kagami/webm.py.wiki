@@ -27,7 +27,7 @@ Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/19
 
 #### Defaults
 
-These are the defaults when using ffmpeg with libvpx 1.4.0:
+These are the defaults when using ffmpeg with libvpx-vp9 1.4.0:
 * profile=0
 * threads=0
 * quality=good (deadline=1000000)
