@@ -17,6 +17,7 @@
 * [Various WebM tools by the libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
 * [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
 * [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
+* [WebM encoder in JavaScript](https://github.com/Kagami/webm.js)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), can split input file into parts and encode them separately to speedup VP9 encoding
