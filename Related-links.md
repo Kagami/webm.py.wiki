@@ -44,31 +44,3 @@
 * [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
 * [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder), can debug and stress test VP9, shareware
-
-#### Threads
-
-##### 8chan
-
-* https://8archive.moe/a/thread/283432/
-* https://8archive.moe/a/thread/260141/
-* https://8archive.moe/a/thread/249420/
-* https://8archive.moe/a/thread/241692/
-* https://8archive.moe/a/thread/229040/
-* https://8archive.moe/a/thread/222549/
-* https://8archive.moe/a/thread/213322
-* https://8archive.moe/a/thread/201785
-* https://8archive.moe/a/thread/182209
-* https://8archive.moe/a/thread/168997
-* https://8archive.moe/a/thread/155180/
-* https://8archive.moe/a/thread/139588/
-* https://8archive.moe/a/thread/126100/
-* https://8archive.moe/a/thread/112898/
-* https://8archive.moe/a/thread/87963/
-* https://8archive.moe/a/thread/71364/
-* https://8archive.moe/a/thread/53824/
-* https://archive.is/GLNw1
-
-##### 2ch.hk (russian)
-
-* https://2ch.hk/s/res/1240405.html
-* http://arhivach.org/thread/40167/
