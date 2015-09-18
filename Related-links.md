@@ -6,6 +6,7 @@
 * [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9)
 * [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
 * [4chan/8chan wiki page on WebM](https://wiki.installgentoo.com/index.php/WebM)
+* [8chan encoding guide](http://dump.bitcheese.net/images/ilynaty/guide.png)
 * [Repo and wiki with a lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 * [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
@@ -14,9 +15,8 @@
 
 ##### CLI
 
-* [Various WebM tools by the libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
+* [Various WebM tools by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
 * [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
-* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
 * [WebM encoder in JavaScript](https://github.com/Kagami/webm.js)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
@@ -27,11 +27,12 @@
 * [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq), can split input file into parts and encode them separately to speedup VP9 encoding
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Another WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
-* [CLI WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
+* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 
 ##### GUI
 
 * [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
+* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
 * [WebM encoder in C#](https://github.com/nixxquality/WebMConverter)
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
