@@ -36,7 +36,7 @@
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
-* [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam/)
+* [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [Qt WebM extracter from YouTube in C++](https://github.com/solusipse/web-to-webm)
 
