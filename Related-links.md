@@ -17,7 +17,6 @@
 
 * [Various WebM tools by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
 * [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
-* [WebM encoder in JavaScript](https://github.com/Kagami/webm.js)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), can split input file into parts and encode them separately to speedup VP9 encoding
@@ -33,7 +32,8 @@
 
 * [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
-* [WebM encoder in C#](https://github.com/nixxquality/WebMConverter)
+* [WebM encoder in JavaScript](https://github.com/Kagami/webm.js)
+* [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam/)
