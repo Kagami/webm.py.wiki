@@ -13,12 +13,11 @@
 * http://www.slideshare.net/DSPIP/google-vp8
 * https://blogs.gnome.org/rbultje/2014/02/22/the-worlds-fastest-vp9-decoder-ffvp9/
 * http://streamingcodecs.blogspot.com/2014/01/vp9-video-codec.html
-* http://x264dev.multimedia.cx/archives/499
 
 ### Related
 
-* [The H.264 Advanced Video Compression Standard](https://books.google.com/books?id=k7nOAiIUo9IC), book on AVC internals, most of concepts are the same in both VP9 and HEVC
 * [xiph posts on video encoding](https://xiph.org/~xiphmont/demo/), [videos and slides](https://wiki.xiph.org/Daala#Presentations)
 * [Dirac docs](http://dirac.sourceforge.net/documentation/algorithm/algorithm/toc.htm), many described concepts are not limited only to Diract codec itself
+* [The H.264 Advanced Video Compression Standard](https://books.google.com/books?id=k7nOAiIUo9IC), book on AVC internals, most of concepts are the same in both VP9 and HEVC
 * [JPEG overview](http://www.pcs-ip.eu/index.php/main/edu/1), video codecs share many similar technics
 * [Video and Audio Compression](https://www.cs.cf.ac.uk/Dave/Multimedia/node200.html), brief overview
