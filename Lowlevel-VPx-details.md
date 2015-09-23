@@ -19,5 +19,6 @@
 
 * [The H.264 Advanced Video Compression Standard](https://books.google.com/books?id=k7nOAiIUo9IC), book on AVC internals, most of concepts are the same in both VP9 and HEVC
 * [xiph posts on video encoding](https://xiph.org/~xiphmont/demo/), [videos and slides](https://wiki.xiph.org/Daala#Presentations)
+* [Dirac docs](http://dirac.sourceforge.net/documentation/algorithm/algorithm/toc.htm), many described concepts are not limited only to Diract codec itself
 * [JPEG overview](http://www.pcs-ip.eu/index.php/main/edu/1), video codecs share many similar technics
 * [Video and Audio Compression](https://www.cs.cf.ac.uk/Dave/Multimedia/node200.html), brief overview
