@@ -59,4 +59,6 @@
 
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [FFQueue](http://ffqueue.bruchhaus.dk/), FFmpeg batch wrapper
+* [TEncoder](http://sourceforge.net/projects/tencoder/)
+* [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
