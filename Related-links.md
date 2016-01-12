@@ -48,3 +48,9 @@
 * [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
 * [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder), can debug and stress test VP9, shareware
+
+##### Other
+
+* [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
+* [FFQueue](http://ffqueue.bruchhaus.dk/), FFmpeg batch wrapper
+* [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
