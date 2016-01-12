@@ -36,7 +36,7 @@
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [GUI to extract & cut YouTube videos](https://github.com/Kagami/wybm), [guide in russian](https://hive.blasux.ru/webm/wybm)
-* [Qt WebM extracter from YouTube in C++](https://github.com/solusipse/web-to-webm)
+* [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (stalled)
