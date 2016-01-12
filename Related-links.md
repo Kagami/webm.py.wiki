@@ -8,6 +8,7 @@
 * [4chan/8chan wiki page on WebM](https://wiki.installgentoo.com/index.php/WebM)
 * [8chan encoding guide](http://dump.bitcheese.net/images/ilynaty/guide.png)
 * [Repo and wiki with a lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
+* [WebM FAQ](https://hive.blasux.ru/webm/s) (in russian)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 * [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
 
@@ -31,14 +32,15 @@
 ##### GUI
 
 * [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
-* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (in development)
 * [WebM encoder in JavaScript](https://github.com/Kagami/webm.js)
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
+* [GUI to extract & cut YouTube videos](https://github.com/Kagami/wybm), [guide in russian](https://hive.blasux.ru/webm/wybm)
+* [Qt WebM extracter from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
-* [Qt WebM extracter from YouTube in C++](https://github.com/solusipse/web-to-webm)
+* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (stalled)
 
 ##### Nonfree
 
