@@ -32,7 +32,6 @@
 ##### GUI
 
 * [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
-* [WebM encoder in JavaScript](https://github.com/Kagami/webm.js)
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
@@ -41,6 +40,13 @@
 * [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (stalled)
+
+##### Online
+
+* [VP8+Opus, client-side](https://kagami.github.io/webm.js/)
+* [Server-side 1](http://video.online-convert.com/convert-to-webm)
+* [Server-side 2](http://convert-video-online.com/)
+* [Server-side 3](http://office-converter.com/Convert-to-WebM)
 
 ##### Nonfree
 
