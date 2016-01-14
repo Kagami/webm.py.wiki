@@ -63,4 +63,5 @@
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [SmartFFmpeg](http://freeware.satria.de/SmartFFmpeg/)
+* [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
