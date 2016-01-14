@@ -35,6 +35,7 @@
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
+* [WebM encoder in Java](https://github.com/Zyin055/WebMConverter)
 * [GUI to extract & cut YouTube videos](https://github.com/Kagami/wybm), [guide in russian](https://hive.blasux.ru/webm/wybm)
 * [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen to WebM in C#](https://github.com/TheTarkus/WebMCam)
@@ -61,4 +62,5 @@
 * [FFQueue](http://ffqueue.bruchhaus.dk/), FFmpeg batch wrapper
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
+* [SmartFFmpeg](http://freeware.satria.de/SmartFFmpeg/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
