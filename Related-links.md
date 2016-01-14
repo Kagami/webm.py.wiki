@@ -63,5 +63,4 @@
 * [FFQueue](http://ffqueue.bruchhaus.dk/), FFmpeg batch wrapper
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
-* [SmartFFmpeg](http://freeware.satria.de/SmartFFmpeg/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
