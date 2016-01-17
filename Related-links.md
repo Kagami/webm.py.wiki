@@ -7,7 +7,7 @@
 * [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
 * [4chan wiki page on WebM](https://wiki.installgentoo.com/index.php/WebM)
 * [8chan encoding guide](https://dump.bitcheese.net/images/ilynaty/guide.png)
-* [2ch encoding guide](https://dump.bitcheese.net/images/isiwywo/guide2.png)
+* [2ch encoding guide](https://dump.bitcheese.net/images/isiwywo/guide2.png) (in russian)
 * [Repo and wiki with a lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
 * [WebM FAQ](https://hive.blasux.ru/webm/s) (in russian)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
