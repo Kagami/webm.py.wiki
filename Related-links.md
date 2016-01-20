@@ -10,8 +10,8 @@
 * [2ch encoding guide](https://dump.bitcheese.net/images/isiwywo/guide2.png) (in russian)
 * [Repo and wiki with a lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
 * [WebM FAQ](https://hive.blasux.ru/webm/s) (in russian)
-* [Thread on 8ch with guides](https://8ch.net/webm/res/2573.html)
-* [Thread on VP9 at doom9](http://forum.doom9.org/showthread.php?t=165839)
+* [Thread at 8ch with guides](https://8ch.net/webm/res/2573.html)
+* [Thread at doom9](http://forum.doom9.org/showthread.php?t=165839)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 
 #### WebM tools
