@@ -48,7 +48,7 @@
 
 ##### Online
 
-* [VP8+Opus, client-side](https://kagami.github.io/webm.js/)
+* [Client-side](https://kagami.github.io/webm.js/)
 * [Server-side 1](http://video.online-convert.com/convert-to-webm)
 * [Server-side 2](http://convert-video-online.com/)
 * [Server-side 3](http://office-converter.com/Convert-to-WebM)
@@ -56,6 +56,7 @@
 
 ##### Nonfree
 
+* [XMedia Recode](http://www.xmedia-recode.de/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
