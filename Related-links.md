@@ -57,6 +57,7 @@
 ##### Nonfree
 
 * [XMedia Recode](http://www.xmedia-recode.de/)
+* [Hybrid](http://www.selur.de/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
