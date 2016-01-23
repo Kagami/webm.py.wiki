@@ -25,11 +25,12 @@
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), can split input file into parts and encode them separately to speedup VP9 encoding
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
+* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 * [WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
 * [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq), can split input file into parts and encode them separately to speedup VP9 encoding
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Another WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
-* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
+* [AutoHotkey script](http://pastebin.com/cRcQnAAT)
 
 ##### GUI
 
