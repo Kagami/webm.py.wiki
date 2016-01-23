@@ -71,3 +71,5 @@
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
+* [Various video tools](https://github.com/Kagami/video-tools)
+* [Userscript to show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality)
