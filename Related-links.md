@@ -18,8 +18,6 @@
 
 ##### CLI
 
-* [Various WebM tools by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
-* [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), can split input file into parts and encode them separately to speedup VP9 encoding
@@ -31,15 +29,17 @@
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Another WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
 * [AutoHotkey script](http://pastebin.com/cRcQnAAT)
+* [Various WebM tools by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
+* [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
 
 ##### GUI
 
-* [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [WebM encoder in Java](https://github.com/Zyin055/WebMConverter)
 * [GUI to extract & cut YouTube videos](https://github.com/Kagami/wybm), [guide in russian](https://hive.blasux.ru/webm/wybm)
+* [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen as WebM in C#](https://github.com/TheTarkus/WebMCam)
 * [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
