@@ -11,6 +11,7 @@
 * [Repo and wiki with a lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
 * [WebM FAQ](https://hive.blasux.ru/webm/s) (in russian)
 * [Thread at 8chan with guides](https://8ch.net/webm/res/2573.html)
+* [Thread at containerchan with guides](http://containerchan.org/tb/demo/res/16.html)
 * [Thread at doom9](http://forum.doom9.org/showthread.php?t=165839)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 
@@ -42,6 +43,7 @@
 * [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
 * [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen as WebM in C#](https://github.com/TheTarkus/WebMCam)
+* [Firefox extension](https://firefogg.org/), [help](https://commons.wikimedia.org/wiki/Commons:Firefogg)
 * [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (stalled)
