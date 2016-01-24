@@ -108,4 +108,4 @@ set /a bitrate=8*2000/%interval%
 
 * [FFmpeg filtering guide](https://trac.ffmpeg.org/wiki/FilteringGuide)
 * [Fancy filtering examples](https://trac.ffmpeg.org/wiki/FancyFilteringExamples)
-* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss` (use `-sn` to remove the softsub track in order to play it in browsers: Firefox per May 2015 still can't play WebM video with included WebVTT stream)
+* [Hardsub subtitles](https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo), [hack](https://trac.ffmpeg.org/ticket/2067#comment:15) to make it work with `-ss` (~~use `-sn` to remove the softsub track in order to play it in browsers: Firefox per May 2015 still can't play WebM video with included WebVTT stream~~ fixed in 43+, but `-sn` still makes sense because browsers can't display it)
