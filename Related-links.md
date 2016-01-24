@@ -1,4 +1,4 @@
-#### General information
+#### General info
 
 * [Official wiki](http://wiki.webmproject.org/)
 * WebM container documentation: [\[1\]](http://www.webmproject.org/docs/container/), [\[2\]](http://wiki.webmproject.org/webm-metadata/global-metadata), [\[3\]](http://wiki.webmproject.org/webm-metadata/temporal-metadata/webvtt-in-webm)
@@ -64,7 +64,7 @@
 * [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder), can debug and stress test VP9, shareware
 * [VP8 analyzer](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
 
-##### Other
+#### Other
 
 * [QWinFF](https://qwinff.github.io/), has VP8 preset, possible to write preset for VP9
 * [FFQueue](http://ffqueue.bruchhaus.dk/), FFmpeg batch wrapper
