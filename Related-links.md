@@ -40,7 +40,7 @@
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [WebM encoder in Java](https://github.com/Zyin055/WebMConverter)
 * [GUI to extract & cut YouTube videos](https://github.com/Kagami/wybm), [guide in russian](https://hive.blasux.ru/webm/wybm)
-* [Lua script to cut & encode clips with mpv](https://gist.github.com/Zehkul/25ea7ae77b30af959be0), has GUI and VP8 support
+* [Lua script for mpv with cut/crop support](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)
 * [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen as WebM in C#](https://github.com/TheTarkus/WebMCam)
 * [Firefox extension](https://firefogg.org/), [help](https://commons.wikimedia.org/wiki/Commons:Firefogg)
