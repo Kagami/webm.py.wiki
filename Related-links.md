@@ -60,6 +60,7 @@
 
 * [XMedia Recode](http://www.xmedia-recode.de/)
 * [Hybrid](http://www.selur.de/)
+* [FFQueue](http://ffqueue.bruchhaus.dk/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
@@ -69,7 +70,6 @@
 #### Other
 
 * [QWinFF](https://qwinff.github.io/), has VP8 preset, possible to write preset for VP9
-* [FFQueue](http://ffqueue.bruchhaus.dk/), FFmpeg batch wrapper
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
