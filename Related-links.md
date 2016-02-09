@@ -62,10 +62,11 @@
 * [Hybrid](http://www.selur.de/)
 * [FFQueue](http://ffqueue.bruchhaus.dk/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
-* [CodecVisa Analyzer](http://codecian.com/), can show VP9 internals, shareware
+* [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer), shareware
+* [CodecVisa VP8/VP9 analyzer](http://codecian.com/), shareware
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
 * [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder), can debug and stress test VP9, shareware
-* [VP8 analyzer](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
+* [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
 
 #### Other
 
