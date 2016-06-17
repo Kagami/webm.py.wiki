@@ -45,11 +45,11 @@
 * [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Capture screen as WebM in C#](https://github.com/thetarkus/WebMCam)
 * [Another WebM screen recorder in C#](https://github.com/sliterok/MCam)
-* [Firefox extension](https://firefogg.org/), ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
+* [Firefox extension](https://firefogg.org/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
 * [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
-* [AOM Web analyzer](https://github.com/mbebenita/aom/commits/ins), ([demo](http://54.235.66.121/aom/ins/))
-* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview), (stalled)
+* [AOM Web analyzer](https://github.com/mbebenita/aom/commits/ins) ([demo](http://54.235.66.121/aom/ins/))
+* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (stalled)
 
 ##### Online
 
