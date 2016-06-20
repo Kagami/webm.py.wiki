@@ -48,8 +48,6 @@
 * [Firefox extension](https://firefogg.org/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
 * [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
-* [AOM Web analyzer](https://github.com/mbebenita/aom/commits/ins) ([demo](http://54.235.66.121/aom/ins/))
-* [Viewer of VP9 frame internals](https://github.com/Kagami/vpxview) (stalled)
 
 ##### Online
 
@@ -79,6 +77,8 @@
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
 * [Various video tools](https://github.com/Kagami/video-tools)
+* [AOM analyzer in JavaScript](https://github.com/mbebenita/aom/commits/ins) ([demo](http://54.235.66.121/aom/ins/), in development)
+* [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
 * [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork), see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2)
 * [GPU-accelerated VP8 encoder](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551) (patches for libvpx)
 * [Userscript to show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality)
