@@ -22,12 +22,12 @@
 
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
-* [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl), can split input file into parts and encode them separately to speedup VP9 encoding
+* [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
 * [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 * [WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
-* [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq), can split input file into parts and encode them separately to speedup VP9 encoding
+* [Another WebM encoder in Batch](http://pastebin.com/2SQuBzYq) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Another WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
 * [AutoHotkey script](http://pastebin.com/cRcQnAAT)
@@ -65,20 +65,20 @@
 * [Hybrid](http://www.selur.de/)
 * [FFQueue](http://ffqueue.bruchhaus.dk/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
-* [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder), shareware
-* [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer), shareware
-* [CodecVisa VP8/VP9 analyzer](http://codecian.com/), shareware
-* [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer), can show VP9 internals, shareware
-* [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder), can debug and stress test VP9, shareware
+* [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder) (shareware)
+* [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
+* [CodecVisa VP8/VP9 analyzer](http://codecian.com/) (shareware)
+* [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer) (can show VP9 internals, shareware)
+* [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder) (can debug and stress test VP9, shareware)
 * [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
 
 #### Other
 
-* [QWinFF](https://qwinff.github.io/), has VP8 preset, possible to write preset for VP9
+* [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
 * [Various video tools](https://github.com/Kagami/video-tools)
 * [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork), see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2)
 * [GPU-accelerated VP8 encoder](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551) (patches for libvpx)
-* [Userscript to show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality
+* [Userscript to show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality)
