@@ -56,6 +56,7 @@
 * [Server-side 2](http://convert-video-online.com/)
 * [Server-side 3](http://office-converter.com/Convert-to-WebM)
 * [Server-side 4](https://cloudconvert.com/)
+* [AOM analyzer](http://aomanalyzer.org/) ([sources](https://github.com/mbebenita/aom/commits/ins))
 
 ##### Nonfree
 
@@ -72,13 +73,12 @@
 
 #### Other
 
-* [AOM analyzer in JavaScript](https://github.com/mbebenita/aom/commits/ins) ([public instance](http://aomanalyzer.org/))
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
-* [Various video tools](https://github.com/Kagami/video-tools)
-* [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
-* [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork), see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2)
-* [GPU-accelerated VP8 encoder](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551) (patches for libvpx)
+* [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork, see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2))
+* [GPU-accelerated VP8 encoder](https://github.com/Italtel-Unimi/libvpx) (libvpx fork, see also [discussion](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551))
 * [Userscript to show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality)
+* [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
+* [Various video tools](https://github.com/Kagami/video-tools)
