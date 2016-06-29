@@ -72,12 +72,12 @@
 
 #### Other
 
+* [AOM analyzer in JavaScript](https://github.com/mbebenita/aom/commits/ins) ([public instance](http://aomanalyzer.org/))
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
 * [Various video tools](https://github.com/Kagami/video-tools)
-* [AOM analyzer in JavaScript](https://github.com/mbebenita/aom/commits/ins) ([demo](http://aomanalyzer.org/), in development)
 * [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
 * [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork), see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2)
 * [GPU-accelerated VP8 encoder](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551) (patches for libvpx)
