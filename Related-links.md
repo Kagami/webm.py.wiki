@@ -56,7 +56,7 @@
 * [Server-side 2](http://convert-video-online.com/)
 * [Server-side 3](http://office-converter.com/Convert-to-WebM)
 * [Server-side 4](https://cloudconvert.com/)
-* [AOM analyzer](http://aomanalyzer.org/) ([sources](https://github.com/mbebenita/aom/commits/ins))
+* [AOM analyzer](http://aomanalyzer.org/)
 
 ##### Nonfree
 
