@@ -33,7 +33,7 @@ These are the defaults when using ffmpeg with libvpx-vp9 1.6.0:
 * profile=0
 * threads=0
 * quality=good (deadline=1000000)
-* cpu-used=1 (-cpu-used = -speed)
+* speed=1 (-cpu-used = -speed)
 * frame-parallel=1
 * tile-columns=6
 * auto-alt-ref=1
@@ -41,7 +41,7 @@ These are the defaults when using ffmpeg with libvpx-vp9 1.6.0:
 * aq-mode=0
 * kf_max_dist=128 (-g)
 
-References: FFmpeg: [libvpxenc.c](https://git.videolan.org/?p=ffmpeg.git;a=blob;f=libavcodec/libvpxenc.c;h=c2408a51742135ae466f18db79ebf7467a28efad;hb=02001ada5cdd1d8b884141134ceb5c8607fa05f7#l876), libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/v1.6.0/vp9/vp9_cx_iface.c#55), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/v1.6.0/vp9/vp9_cx_iface.c#1565).
+References: FFmpeg: [libvpxenc.c](https://git.videolan.org/?p=ffmpeg.git;a=blob;f=libavcodec/libvpxenc.c;hb=n3.1.1#l1020), libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/v1.6.0/vp9/vp9_cx_iface.c#55), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/v1.6.0/vp9/vp9_cx_iface.c#1565).
 
 #### Other
 
