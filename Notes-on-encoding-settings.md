@@ -15,23 +15,23 @@ Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/19
 
 #### threads
 
-`-threads` [set to 0 by default](#defaults) with FFmpeg, and so encoder uses only single thread even with VP8/tile-columns in VP9 because it can't auto-detect the amount of threads on the system. You need to manually raise its value.
-
-#### static-thresh, aq-mode
-
-* `-static-thresh` might help if your video is mostly static: [\[1\]](http://www.webmproject.org/docs/encoder-parameters/#8-video-conferencing), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/d36852b702e6726db57cabe19e47d9aaa18c3ecb)
-* `-aq-mode` might give an improvement in psychovisual quality for some content: [\[1\]](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2404), [\[2\]](http://www.webmproject.org/docs/webm-sdk/group__vp8__encoder.html#gga6deae3d561c838952552c3d3756322eca375af288e2d7fa169cbfef4ba586c1d2)
+Threads autodetection doesn't work with libvpx so you need to manually raise `-threads` value.
 
 #### Profiles, transparency
 
-* Current state of VP9 profiles in libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/5926e7c0e8b3822e50b0a85ff7d59bc75b7ac4ee), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/common/vp9_enums.h#28); summary: no alpha, support for different chroma subsamplings, support for higher bit depths, but some players/devices/decoders may lack support e.g. Chrome-based browsers (Firefox 38 on Windows seems to be able to play higher chroma subsamplings with minimal errors; see also [bug 1215089](https://bugzilla.mozilla.org/show_bug.cgi?id=1215089))
-* Current state of VP8 alpha: [\[1\]](https://ffmpeg.org/pipermail/ffmpeg-user/2014-January/019283.html), [\[2\]](http://wiki.webmproject.org/alpha-channel); summary: you can encode video with alpha channel with libvpx (`-pix_fmt +yuva420p`) but only Chrome can recognize it, other players/browsers will ignore it
+* Current state of VP9 profiles in libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/5926e7c0e8b3822e50b0a85ff7d59bc75b7ac4ee), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/common/vp9_enums.h#28); summary: support for different chroma subsamplings, support for higher bit depths, but some players/devices/decoders may lack support e.g. Chrome-based browsers; see also [bug 1215089](https://bugzilla.mozilla.org/show_bug.cgi?id=1215089)
+* Current state of VP8/VP9 alpha: [\[1\]](https://ffmpeg.org/pipermail/ffmpeg-user/2014-January/019283.html), [\[2\]](http://wiki.webmproject.org/alpha-channel), [\[3\]](https://codereview.chromium.org/2096813002/); summary: you can encode video with alpha channel with libvpx (`-pix_fmt +yuva420p`) but only Chrome can recognize it, other players/browsers will ignore it
+
+#### Colormatrix
+
+Firefox always uses BT.601 colormatrix to display WebM, see [bug 1210357](https://bugzilla.mozilla.org/show_bug.cgi?id=1210357). Chrome respects video's colormatrix tags and has [height-based heuristics](https://chromium.googlesource.com/chromium/src.git/+/7cb4525761b68e41671af9006920d568be3c5405). In order to make WebM look exactly the same in these two browsers you need to convert video to BT.601 (`-vf colormatrix=bt709:bt601`; also don't forget about dithering) and tag it so (`-colorspace bt470bg`; only for VP9, VP8 always uses BT.601 per spec).
+
+**TODO:** Research Edge behavior?
 
 #### Defaults
 
 These are the defaults when using ffmpeg with libvpx-vp9 1.6.0:
 * profile=0
-* threads=0
 * quality=good (deadline=1000000)
 * speed=1 (-cpu-used = -speed)
 * frame-parallel=1
