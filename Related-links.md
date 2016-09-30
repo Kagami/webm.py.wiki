@@ -24,6 +24,7 @@
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer/blob/master/2ch-webm-resizer.pl) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
+* [WebM encoder in Python](https://github.com/Kagami/webm.py) (this repo; also has GUI mode for cut/crop)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
 * [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 * [WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
