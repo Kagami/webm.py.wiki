@@ -52,11 +52,12 @@
 
 ##### Online
 
-* [Client-side](https://kagami.github.io/webm.js/)
-* [Server-side 1](http://video.online-convert.com/convert-to-webm)
-* [Server-side 2](http://convert-video-online.com/)
-* [Server-side 3](http://office-converter.com/Convert-to-WebM)
-* [Server-side 4](https://cloudconvert.com/)
+* [Client-side](https://kagami.github.io/webm.js/) (VP8/Opus)
+* [Server-side 1](http://video.online-convert.com/convert-to-webm) (VP8/Vorbis)
+* [Server-side 2](http://convert-video-online.com/) (VP8/Vorbis)
+* [Server-side 3](http://office-converter.com/Convert-to-WebM) (VP8/Vorbis)
+* [Server-side 4](https://cloudconvert.com/) (VP8/Vorbis)
+* [Server-side 5](http://webmgems.com/) (VP8, grabs video from YouTube, applies watermark)
 * [AOM analyzer](http://aomanalyzer.org/)
 
 ##### Nonfree
