@@ -66,6 +66,7 @@
 * [Hybrid](http://www.selur.de/)
 * [FFQueue](http://ffqueue.bruchhaus.dk/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
+* [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
 * [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder) (shareware)
 * [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
 * [CodecVisa VP8/VP9 analyzer](http://codecian.com/) (shareware)
