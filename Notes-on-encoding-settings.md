@@ -24,7 +24,9 @@ Threads autodetection doesn't work with libvpx so you need to manually raise `-t
 
 #### Colormatrix
 
-Firefox always uses BT.601 colormatrix to display WebM, see [bug 1210357](https://bugzilla.mozilla.org/show_bug.cgi?id=1210357). Chrome respects video's colormatrix tags and has [height-based heuristics](https://chromium.googlesource.com/chromium/src.git/+/7cb4525761b68e41671af9006920d568be3c5405). In order to make WebM look exactly the same in these two browsers you need to convert video to BT.601 (`-vf colormatrix=bt709:bt601`; also don't forget about dithering) and tag it so (`-colorspace bt470bg`; only for VP9, VP8 always uses BT.601 per spec).
+~~Firefox always uses BT.601 colormatrix to display WebM, see [bug 1210357](https://bugzilla.mozilla.org/show_bug.cgi?id=1210357). Chrome respects video's colormatrix tags and has [height-based heuristics](https://chromium.googlesource.com/chromium/src.git/+/7cb4525761b68e41671af9006920d568be3c5405). In order to make WebM look exactly the same in these two browsers you need to convert video to BT.601 (`-vf colormatrix=bt709:bt601`; also don't forget about dithering) and tag it so (`-colorspace bt470bg`; only for VP9, VP8 always uses BT.601 per spec).~~
+
+**UPDATE:** Firefox 52+ supports tagged BT.709 videos, BT.601 is default. Chrome also support colormatrix tags. So always mark your videos and they should be displayed correctly in both browsers.
 
 **TODO:** Research Edge behavior?
 
