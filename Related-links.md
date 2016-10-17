@@ -59,6 +59,7 @@
 * [Server-side 4](https://cloudconvert.com/) (VP8/Vorbis)
 * [Server-side 5](http://webmgems.com/) (VP8, grabs video from YouTube, applies watermark)
 * [AOM analyzer](http://aomanalyzer.org/)
+* [Audio WebM maker](https://mkwebm-epzv.rhcloud.com/)
 
 ##### Nonfree
 
@@ -87,3 +88,6 @@
 * [VP8 implementations](http://wiki.webmproject.org/vp8-implementations)
 * [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
 * [Various video tools](https://github.com/Kagami/video-tools)
+* [Screamer detector](https://github.com/stop-scrolling/webm-project)
+* [2ch WebM player](https://webmch.ru/)
+* [Another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
