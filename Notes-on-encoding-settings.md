@@ -20,7 +20,7 @@ Threads autodetection doesn't work with libvpx so you need to manually raise `-t
 #### Profiles, transparency
 
 * Current state of VP9 profiles in libvpx: [\[1\]](https://chromium.googlesource.com/webm/libvpx/+/5926e7c0e8b3822e50b0a85ff7d59bc75b7ac4ee), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/c77b1f5acd09852aff1ba09d7f371728a60634d7/vp9/common/vp9_enums.h#28); summary: support for different chroma subsamplings, support for higher bit depths, but some players/devices/decoders may lack support e.g. Chrome-based browsers; see also [bug 1215089](https://bugzilla.mozilla.org/show_bug.cgi?id=1215089)
-* Current state of VP8/VP9 alpha: [\[1\]](https://ffmpeg.org/pipermail/ffmpeg-user/2014-January/019283.html), [\[2\]](http://wiki.webmproject.org/alpha-channel), [\[3\]](https://codereview.chromium.org/2096813002/); summary: you can encode video with alpha channel with libvpx (`-pix_fmt +yuva420p`) but only Chrome can recognize it, other players/browsers will ignore it
+* Current state of VP8/VP9 alpha: [\[1\]](https://ffmpeg.org/pipermail/ffmpeg-user/2014-January/019283.html), [\[2\]](http://wiki.webmproject.org/alpha-channel), [\[3\]](https://codereview.chromium.org/2096813002/); summary: you can encode video with alpha channel with libvpx (`-pix_fmt yuva420p`) but only Chrome can recognize it, other players/browsers will ignore it
 
 #### Colormatrix
 
