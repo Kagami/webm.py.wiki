@@ -67,6 +67,7 @@
 * [XMedia Recode](http://www.xmedia-recode.de/)
 * [Hybrid](http://www.selur.de/)
 * [FFQueue](http://ffqueue.bruchhaus.dk/)
+* [Yet another WebM screen recorder](http://blog.bahraniapps.com/vclip/)
 * [Commercial WebM Tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [KWEBGems](https://github.com/tentaclegrape/KWEBGems/releases) (Windows and OS X support)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
