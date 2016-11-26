@@ -34,7 +34,7 @@
 * [Another WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Fit audio to limit in Bash](https://github.com/VP8M8/WebM-Auto-Audio), [analogue in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/fit-audio-to-limit)
 * [AutoHotkey script](http://pastebin.com/cRcQnAAT)
-* [Various WebM tools by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
+* [Various video tools](https://github.com/Kagami/video-tools), [some more](https://github.com/pituz/webm-thread/tree/master/tools), [by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
 * [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
 
 ##### GUI
@@ -83,7 +83,6 @@
 
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
 * [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality)
-* [Various video tools](https://github.com/Kagami/video-tools), [some more](https://github.com/pituz/webm-thread/tree/master/tools)
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
