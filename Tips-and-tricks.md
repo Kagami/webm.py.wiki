@@ -15,7 +15,7 @@ ffprobe -v quiet -show_frames -select_streams v file.webm |\
 
 **TODO:** `ffprobe -show_packets` and `mkvinfo -v` should be faster.
 
-Or with `webm_info` tool (grab it [here](https://chromium.googlesource.com/webm/webm-tools/+/master/webm_info/)):
+Or with `webm_info` tool (grab it [here](https://chromium.googlesource.com/webm/libwebm/+/master/webm_info.cc)):
 ```bash
 webm_info -i file.webm -all -noaudio | grep -c key:1
 ```
