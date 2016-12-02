@@ -11,7 +11,7 @@
 
 #### frame-parallel, tile-columns
 
-Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: `-frame-parallel` should be disabled since libvpx 1.4.0. Its multithreading capabilities were removed and has a worse impact on output quality than tile-columns, resulting in it becoming effectively decrepit. `-tile-columns` slightly affects output quality but it's the only mechanism in VP9 to provide multithread encoding and decoding.
+Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: `-frame-parallel` should be disabled since libvpx 1.4.0. Its multithreading capabilities were removed, resulting in it becoming effectively decrepit. `-tile-columns` slightly affects output quality but it's the only mechanism in VP9 to provide multithread encoding and decoding.
 
 #### threads
 
