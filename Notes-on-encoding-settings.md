@@ -28,7 +28,10 @@ Threads autodetection doesn't work with libvpx so you need to manually raise `-t
 
 **UPDATE:** Firefox 52+ supports tagged BT.709 videos, BT.601 is default. Chrome also support colormatrix tags. So always mark your videos and they should be displayed correctly in both browsers.
 
-**TODO:** Research Edge behavior?
+**UPDATE2:** Firefox 53+ has [BT.709 by default for VP9](https://bugzilla.mozilla.org/show_bug.cgi?id=1305907). It was compared with mpv's output on [this video](https://www.youtube.com/watch?v=zkg-TJQQoGk) and showed almost the same picture, with minor differences for blue and pink stripes. Chromium's output for the same video is very different, slightly similar to `--vf format=colormatrix=bt.709:colorlevels=full`. I.e. BT.709 is correctly chosen but overall picture seems to be very wrong.
+
+**TODO:** Research Edge behavior?  
+**TODO:** Get some reference BT.709 implementation, file bugs to Firefox and Chrome.
 
 #### Defaults
 
