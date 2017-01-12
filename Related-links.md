@@ -39,6 +39,7 @@
 
 ##### GUI
 
+* [Cross-platform WebM encoder](https://github.com/Kagami/boram) ([guide in russian](https://hive.blasux.ru/webm/boram))
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
