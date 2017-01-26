@@ -4,7 +4,8 @@
 * [VP9 bitstream overview](https://tools.ietf.org/html/draft-grange-vp9-bitstream-00) (obsolete)
 * [VP8 data format RFC](https://tools.ietf.org/html/rfc6386)
 * [Overview of VP9 technical details](http://forum.doom9.org/showthread.php?t=168947)
-* [Intra Compression Eﬃciency in VP9 and HEVC](https://www.academia.edu/5893478/Intra_Compression_Efficiency_in_VP9_and_HEVC)
+* [Intra Compression Efficiency in VP9 and HEVC](https://www.academia.edu/5893478/Intra_Compression_Efficiency_in_VP9_and_HEVC)
+* [Overview of the VP9 video codec](https://blogs.gnome.org/rbultje/2016/12/13/overview-of-the-vp9-video-codec/)
 
 ### Slides/blog posts
 
