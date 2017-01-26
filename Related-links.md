@@ -61,7 +61,6 @@
 * [Server-side 3](http://office-converter.com/Convert-to-WebM) (VP8/Vorbis)
 * [Server-side 4](https://cloudconvert.com/) (VP8/Vorbis)
 * [Server-side 5](http://webmgems.com/) (VP8, grabs video from YouTube, applies watermark)
-* [AOM analyzer](http://aomanalyzer.org/)
 * [Audio WebM maker](https://mkwebm-epzv.rhcloud.com/)
 
 ##### Nonfree
