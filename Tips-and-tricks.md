@@ -30,7 +30,7 @@ ffplay -f lavfi 'movie=their.webm,crop=w=iw/2:x=0[their];
 
 Demo (our video at right, their at left):
 
-[![](http://dump.bitcheese.net/images/ukojoha/compare1.png)](http://dump.bitcheese.net/images/ukojoha/compare1.png)
+[![](compare1.png)](compare1.png)
 
 This command can be easily tuned to compare videos with the different resolutions or to apply some other filters. You got the idea.
 
@@ -53,11 +53,11 @@ ffplay -f lavfi "movie=our.webm,$(t OUR 5 5 20 red),
 
 Demo (our video at left, their at right):
 
-[![](http://dump.bitcheese.net/images/odatuwi/compare2.png)](http://dump.bitcheese.net/images/odatuwi/compare2.png)
+[![](compare2.png)](compare2.png)
 
 #### Tiled maps of videos
 
-[![](http://dump.bitcheese.net/images/ofuhoci/1.png)](http://dump.bitcheese.net/images/ofuhoci/1.png)
+[![](tile.png)](tile.png)
 
 ```cmd
 @echo off
