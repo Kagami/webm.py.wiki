@@ -1,7 +1,3 @@
-This wiki contains some encoding tricks and links to documentation on WebM/VPx.
+This wiki contains links to programs, services and documentation on WebM/VPx. See contents on the right.
 
-* [Notes on encoding settings](Notes-on-encoding-settings)
-* [Tips and tricks](Tips-and-tricks)
-* [Lowlevel VPx details](Lowlevel-VPx-details)
-* [Related links](Related-links)
-* [AOM](AOM)
+The goal is to collect everything related to WebM technology in a single place. Feel free to contribute new links or updates.
