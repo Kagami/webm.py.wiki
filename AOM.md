@@ -12,4 +12,5 @@
 * *\[2016-12-08\]* [AV1's rate control system](https://pars.ee/slides/allhands16_xiphrc.pdf)
 * *\[2017-01-18\]* [AOM Update](https://www.youtube.com/watch?v=lzPaldsmJbk), [slides](https://people.xiph.org/~tterribe/pubs/lca2017/aom.pdf)
 * *\[2017-01-xx\]* [Integration of PVQ into AV1](https://people.xiph.org/~tterribe/daala/daala-icip2017.pdf)
+* *\[2017-02-05\]* [AOM Update](https://video.fosdem.org/2017/K.3.401/om_av1.mp4), [slides](https://fosdem.org/2017/schedule/event/om_av1/attachments/slides/1795/export/events/attachments/om_av1/slides/1795/av1_update.pdf)
 * *\[2017-02-10\]* [AV1 Bitstream Analyzer](https://medium.com/@mbebenita/av1-bitstream-analyzer-d25f1c27072b)
