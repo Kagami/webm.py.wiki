@@ -97,5 +97,5 @@
 * [2ch WebM player](https://webm-sj9.rhcloud.com/), [repo](https://github.com/Karasiq/webm-tv)
 * [Another 2ch WebM player](https://webmch.ru/)
 * [Yet another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
-* [Screamer detector](https://github.com/stop-scrolling/webm-project)
+* [WebM screamer detector](https://github.com/stop-scrolling/webm-project)
 * [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
