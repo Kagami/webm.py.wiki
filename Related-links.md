@@ -86,8 +86,8 @@
 * [WebM screen recorder](http://blog.bahraniapps.com/vclip/)
 * [WebM plugin for Internet Explorer](https://tools.google.com/dlpage/webmmf/)
 * [2ch WebM player](https://webmch.ru/)
-* [WebM tools](http://www.webmproject.org/tools/#non-commercial-webm-tools)
 * [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
+* [WebM tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
 * [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder) (shareware)
 * [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
@@ -97,7 +97,9 @@
 
 #### Other
 
-* [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
+* [Arista Transcoder](https://github.com/danielgtaylor/arista)
+* [QWinFF](https://github.com/qwinff/qwinff) (has VP8 preset, possible to write preset for VP9)
+* [Transmageddon](http://www.linuxrising.org/)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
