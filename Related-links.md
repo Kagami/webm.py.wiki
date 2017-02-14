@@ -90,7 +90,7 @@
 * [WebM encoder](https://github.com/tentaclegrape/KWEBGems/releases) (Windows and OS X support)
 * [WebM screen recorder](http://blog.bahraniapps.com/vclip/)
 * [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
-* [WebM tools](http://www.webmproject.org/tools/#commercial-webm-tools)
+* [Commercial WebM tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
 * [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder) (shareware)
 * [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
