@@ -40,16 +40,17 @@
 
 ##### GUI
 
-* [Cross-platform WebM encoder](https://github.com/Kagami/boram) ([guide in russian](https://hive.blasux.ru/webm/boram))
+* [Cross-platform WebM encoder in JavaScript](https://github.com/Kagami/boram) ([guide in russian](https://hive.blasux.ru/webm/boram))
+* [Another cross-platform WebM encoder in C++](https://github.com/Compizfox/QtWebMConverter)
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [WebM encoder in Java](https://github.com/Zyin055/WebMConverter)
-* [GUI to extract & cut YouTube videos](https://github.com/Kagami/wybm) ([guide in russian](https://hive.blasux.ru/webm/wybm))
+* [WebM YouTube downloader in JavaScript](https://github.com/Kagami/wybm) ([guide in russian](https://hive.blasux.ru/webm/wybm))
+* [Another WebM YouTube downloader in C++](https://github.com/solusipse/web-to-webm)
 * [WebM screen recorder in C#](https://github.com/thetarkus/WebMCam)
 * [Another WebM screen recorder in C#](https://github.com/sliterok/MCam)
 * [Lua script for mpv with cut/crop support](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)
-* [Qt WebM extractor from YouTube in C++](https://github.com/solusipse/web-to-webm)
 * [Firefox extension](https://firefogg.org/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
 * [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
 * [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
