@@ -23,9 +23,9 @@
 
 * [WebM encoder in Python](https://github.com/Kagami/webm.py) (this repo; also has GUI mode for cut/crop)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
-* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
-* [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
+* [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f) (can also record screen and has GUI mode for cut/crop)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
+* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap) (can also download from YouTube)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
 * [WebM encoder in Batch](https://github.com/VP8M8/WebM-Encoder-Batch) (can split input file into parts and encode them separately to speedup VP9 encoding)
@@ -36,11 +36,10 @@
 * [WebM screen recorder in Bash](https://github.com/DanielFGray/yaxg)
 * [AutoHotkey script](http://pastebin.com/cRcQnAAT)
 * [Various video tools](https://github.com/Kagami/video-tools), [some more](https://github.com/pituz/webm-thread/tree/master/tools), [by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
-* [Simple inspector of WebM container](https://chromium.googlesource.com/webm/webminspector)
 
 ##### GUI
 
-* [WebM encoder in JavaScript](https://github.com/Kagami/boram) ([guide in russian](https://hive.blasux.ru/webm/boram))
+* [WebM encoder in JavaScript](https://github.com/Kagami/boram) (also embeds youtube-dl and mpv; [guide in russian](https://hive.blasux.ru/webm/boram))
 * [WebM encoder in C++](https://github.com/Compizfox/QtWebMConverter)
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
