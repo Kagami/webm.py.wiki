@@ -21,13 +21,13 @@
 
 ##### CLI
 
+* [WebM encoder in Python](https://github.com/Kagami/webm.py) (this repo; also has GUI mode for cut/crop)
+* [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
+* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
-* [WebM encoder in Python](https://github.com/Kagami/webm.py) (this repo; also has GUI mode for cut/crop)
-* [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
-* [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap)
 * [WebM encoder in Batch](https://github.com/VP8M8/WebM-Encoder-Batch) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [Another WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
 * [WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
@@ -40,20 +40,17 @@
 
 ##### GUI
 
-* [Cross-platform WebM encoder in JavaScript](https://github.com/Kagami/boram) ([guide in russian](https://hive.blasux.ru/webm/boram))
-* [Another cross-platform WebM encoder in C++](https://github.com/Compizfox/QtWebMConverter)
+* [WebM encoder in JavaScript](https://github.com/Kagami/boram) ([guide in russian](https://hive.blasux.ru/webm/boram))
+* [WebM encoder in C++](https://github.com/Compizfox/QtWebMConverter)
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [WebM encoder in Java](https://github.com/Zyin055/WebMConverter)
+* [WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [WebM YouTube downloader in JavaScript](https://github.com/Kagami/wybm) ([guide in russian](https://hive.blasux.ru/webm/wybm))
-* [Another WebM YouTube downloader in C++](https://github.com/solusipse/web-to-webm)
+* [WebM YouTube downloader in C++](https://github.com/solusipse/web-to-webm)
 * [WebM screen recorder in C#](https://github.com/thetarkus/WebMCam)
 * [Another WebM screen recorder in C#](https://github.com/sliterok/MCam)
-* [Lua script for mpv with cut/crop support](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)
-* [Firefox extension](https://firefogg.org/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
-* [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
-* [Qt WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 
 ##### Online
 
@@ -85,6 +82,9 @@
 
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
 * [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://ccd0.github.io/4chan-x/)
+* [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
+* [Lua script for mpv with cut/crop support](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)
+* [Firefox extension](https://firefogg.org/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
