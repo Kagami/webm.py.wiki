@@ -82,7 +82,7 @@
 #### Other
 
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
-* [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (similar to [4chan-x](https://ccd0.github.io/4chan-x/) functionality)
+* [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js) (also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://ccd0.github.io/4chan-x/))
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
