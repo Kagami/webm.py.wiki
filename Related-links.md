@@ -53,40 +53,50 @@
 * [WebM screen recorder in C#](https://github.com/thetarkus/WebMCam)
 * [Another WebM screen recorder in C#](https://github.com/sliterok/MCam)
 
+##### Web
+
+* [Watch WebMs in Edge](https://github.com/Kagami/webmify)
+* [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://github.com/ccd0/4chan-x)
+* [NPAPI VLC WebM plugin](https://wiki.videolan.org/Documentation:WebPlugin/)
+* [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
+* [WebM extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/firefogg/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg), [dev](http://firefogg.org/dev/))
+* [2ch WebM player](https://webm-sj9.rhcloud.com/), [repo](https://github.com/Karasiq/webm-tv)
+* [Another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
+* [WebM screamer detector](https://github.com/stop-scrolling/webm-project)
+
 ##### Online
 
 * [Client-side](https://kagami.github.io/webm.js/) (VP8/Opus)
+
+##### Online nonfree
+
 * [Server-side 1](http://video.online-convert.com/convert-to-webm) (VP8/Vorbis)
 * [Server-side 2](http://convert-video-online.com/) (VP8/Vorbis)
 * [Server-side 3](http://office-converter.com/Convert-to-WebM) (VP8/Vorbis)
 * [Server-side 4](https://cloudconvert.com/) (VP8/Vorbis)
 * [Server-side 5](http://webmgems.com/) (VP8, grabs video from YouTube, applies watermark)
-* [Audio WebM maker](https://mkwebm-epzv.rhcloud.com/) (VP8/Opus)
+* [WebM album art encoder](https://mkwebm-epzv.rhcloud.com/) (VP8/Opus)
 
 ##### Nonfree
 
 * [XMedia Recode](http://www.xmedia-recode.de/)
 * [Hybrid](http://www.selur.de/)
 * [FFQueue](http://ffqueue.bruchhaus.dk/)
-* [WebM Tools](http://www.webmproject.org/tools/#non-commercial-webm-tools)
-* [Yet another WebM screen recorder](http://blog.bahraniapps.com/vclip/)
-* [KWEBGems](https://github.com/tentaclegrape/KWEBGems/releases) (Windows and OS X support)
+* [WebM encoder](https://github.com/tentaclegrape/KWEBGems/releases) (Windows and OS X support)
+* [WebM screen recorder](http://blog.bahraniapps.com/vclip/)
+* [WebM plugin for Internet Explorer](https://tools.google.com/dlpage/webmmf/)
+* [2ch WebM player](https://webmch.ru/)
+* [WebM tools](http://www.webmproject.org/tools/#non-commercial-webm-tools)
+* [VP8 analyzer](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
 * [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder) (shareware)
 * [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
 * [CodecVisa VP8/VP9 analyzer](http://codecian.com/) (shareware)
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer) (can show VP9 internals, shareware)
-* [Intel Stress Bitstreams and Encoder 2015](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder) (can debug and stress test VP9, shareware)
-* [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
+* [Intel Stress Bitstreams and Encoder 2017](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder) (can debug and stress test VP9, shareware)
 
 #### Other
 
-* [Watch WebMs in Edge](https://github.com/Kagami/webmify)
-* [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://github.com/ccd0/4chan-x)
-* [NPAPI VLC WebM plugin](https://wiki.videolan.org/Documentation:WebPlugin/)
-* [WebM plugin for Internet Explorer](https://tools.google.com/dlpage/webmmf/)
-* [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
-* [WebM extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/firefogg/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg))
 * [QWinFF](https://qwinff.github.io/) (has VP8 preset, possible to write preset for VP9)
 * [TEncoder](http://sourceforge.net/projects/tencoder/)
 * [WinFF](http://winff.org/html_new/)
@@ -94,8 +104,4 @@
 * [VP8 implementations](http://wiki.webmproject.org/vp8-implementations)
 * [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork, see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2))
 * [GPU-accelerated VP8 encoder](https://github.com/Italtel-Unimi/libvpx) (libvpx fork, see also [discussion](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551))
-* [2ch WebM player](https://webm-sj9.rhcloud.com/), [repo](https://github.com/Karasiq/webm-tv)
-* [Another 2ch WebM player](https://webmch.ru/)
-* [Yet another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
-* [WebM screamer detector](https://github.com/stop-scrolling/webm-project)
-* [VP9 analyzer in Rust](https://github.com/Kagami/vpxview) (stalled)
+* [VP9 analyzer in Rust](https://github.com/Kagami/vpxview)
