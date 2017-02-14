@@ -19,7 +19,7 @@
 
 #### WebM tools
 
-##### CLI
+#### CLI
 
 * [WebM encoder in Python](https://github.com/Kagami/webm.py) (this repo; also has GUI mode for cut/crop)
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
@@ -37,7 +37,7 @@
 * [AutoHotkey script](http://pastebin.com/cRcQnAAT)
 * [Various video tools](https://github.com/Kagami/video-tools), [some more](https://github.com/pituz/webm-thread/tree/master/tools), [by libvpx devs](https://chromium.googlesource.com/webm/webm-tools)
 
-##### GUI
+#### GUI
 
 * [WebM encoder in JavaScript](https://github.com/Kagami/boram) (also embeds youtube-dl and mpv; [guide in russian](https://hive.blasux.ru/webm/boram))
 * [WebM encoder in C++](https://github.com/Compizfox/QtWebMConverter)
@@ -53,7 +53,7 @@
 * [WebM screen recorder in C#](https://github.com/thetarkus/WebMCam)
 * [Another WebM screen recorder in C#](https://github.com/sliterok/MCam)
 
-##### Web
+#### Web
 
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
 * [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://github.com/ccd0/4chan-x)
@@ -64,11 +64,16 @@
 * [Another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
 * [WebM screamer detector](https://github.com/stop-scrolling/webm-project)
 
-##### Online
+#### Web nonfree
+
+* [WebM plugin for Internet Explorer](https://tools.google.com/dlpage/webmmf/)
+* [2ch WebM player](https://webmch.ru/)
+
+#### Online
 
 * [Client-side](https://kagami.github.io/webm.js/) (VP8/Opus)
 
-##### Online nonfree
+#### Online nonfree
 
 * [Server-side 1](http://video.online-convert.com/convert-to-webm) (VP8/Vorbis)
 * [Server-side 2](http://convert-video-online.com/) (VP8/Vorbis)
@@ -77,15 +82,13 @@
 * [Server-side 5](http://webmgems.com/) (VP8, grabs video from YouTube, applies watermark)
 * [WebM album art encoder](https://mkwebm-epzv.rhcloud.com/) (VP8/Opus)
 
-##### Nonfree
+#### Nonfree
 
 * [XMedia Recode](http://www.xmedia-recode.de/)
 * [Hybrid](http://www.selur.de/)
 * [FFQueue](http://ffqueue.bruchhaus.dk/)
 * [WebM encoder](https://github.com/tentaclegrape/KWEBGems/releases) (Windows and OS X support)
 * [WebM screen recorder](http://blog.bahraniapps.com/vclip/)
-* [WebM plugin for Internet Explorer](https://tools.google.com/dlpage/webmmf/)
-* [2ch WebM player](https://webmch.ru/)
 * [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
 * [WebM tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
