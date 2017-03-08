@@ -9,9 +9,11 @@
 
 **UPDATE:** libvpx 1.6.0 now uses kf_max_dist=128 by default. See: [\[1\]](http://permalink.gmane.org/gmane.comp.multimedia.webm.devel/2587), [\[2\]](https://chromium.googlesource.com/webm/libvpx/+/14828e756f92175c1a3c097c1048c01bbfba43a9%5E!/)
 
-#### frame-parallel, tile-columns
+#### frame-parallel, tile-columns, row-mt
 
 Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: `-frame-parallel` should be disabled since libvpx 1.4.0. Its multithreading capabilities were removed, resulting in it becoming effectively decrepit. `-tile-columns` slightly affects output quality but it's the only mechanism in VP9 to provide multithread encoding and decoding.
+
+**UPDATE:** ffmpeg 3.3/libvpx 1.6.2 support [-row-mt option](https://groups.google.com/a/webmproject.org/forum/#!topic/codec-devel/oiHjgEdii2U) which provides better encoding parallelization.
 
 #### threads
 
@@ -41,6 +43,7 @@ These are the defaults when using ffmpeg with libvpx-vp9 1.6.0:
 * speed=1 (-cpu-used = -speed)
 * frame-parallel=1
 * tile-columns=6
+* row-mt=0
 * auto-alt-ref=1
 * lag-in-frames=25
 * aq-mode=0
