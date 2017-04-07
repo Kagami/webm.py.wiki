@@ -92,7 +92,7 @@
 * [VP8 analyzer in Java](https://groups.google.com/a/webmproject.org/forum/#!topic/webm-discuss/GnZlEI7bgQo)
 * [Commercial WebM tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
-* [Eve VP9 encoder](http://www.twoorioles.com/eve-vp9-video-encoder) (shareware)
+* [Eve VP9 encoder](https://www.twoorioles.com/eve-for-vp9) (shareware)
 * [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
 * [CodecVisa VP8/VP9 analyzer](http://codecian.com/) (shareware)
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer) (can show VP9 internals, shareware)
