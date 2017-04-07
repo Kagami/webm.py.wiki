@@ -93,7 +93,7 @@
 * [Commercial WebM tools](http://www.webmproject.org/tools/#commercial-webm-tools)
 * [VP9 OTT Encoder](http://www.ittiam.com/products/software-ips/video/vp9/) (shareware)
 * [Eve VP9 encoder](https://www.twoorioles.com/eve-for-vp9) (shareware)
-* [Two Orioles VP9 analyzer](http://www.twoorioles.com/analyzer) (shareware)
+* [Two Orioles VP9 analyzer](https://www.twoorioles.com/vp9-analyzer) (shareware)
 * [CodecVisa VP8/VP9 analyzer](http://codecian.com/) (shareware)
 * [Intel Video Pro Analyzer](https://software.intel.com/en-us/intel-video-pro-analyzer) (can show VP9 internals, shareware)
 * [Intel Stress Bitstreams and Encoder 2017](https://software.intel.com/en-us/intel-stress-bitstreams-and-encoder) (can debug and stress test VP9, shareware)
