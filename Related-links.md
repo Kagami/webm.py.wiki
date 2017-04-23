@@ -57,6 +57,7 @@
 
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
 * [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://github.com/ccd0/4chan-x)
+* [Add WebM support to 0chan](https://github.com/Kagami/video-tools/blob/master/0chan-webm.user.js)
 * [NPAPI VLC WebM plugin](https://wiki.videolan.org/Documentation:WebPlugin/)
 * [WebM plugin for Adobe products](https://github.com/fnordware/AdobeWebM)
 * [WebM extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/firefogg/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg), [dev](http://firefogg.org/dev/))
