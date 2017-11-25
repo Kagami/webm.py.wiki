@@ -3,7 +3,7 @@
 * [Official wiki](http://wiki.webmproject.org/)
 * WebM container documentation: [\[1\]](http://www.webmproject.org/docs/container/), [\[2\]](http://wiki.webmproject.org/webm-metadata/global-metadata), [\[3\]](http://wiki.webmproject.org/webm-metadata/temporal-metadata/webvtt-in-webm)
 * [Official VP9 encoding guide](http://wiki.webmproject.org/ffmpeg/vp9-encoding-guide)
-* [Yet another official VP9 encoding guide](https://developers.google.com/media/vp9/)
+* [Another official VP9 encoding guide](https://developers.google.com/media/vp9/)
 * [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9)
 * [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
 * [4chan wiki page on WebM](https://wiki.installgentoo.com/index.php/WebM)
@@ -47,7 +47,7 @@
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
 * [Yet yet another WebM encoder in C#](https://github.com/Legiaoday/TasuketeWebMConverter)
 * [WebM encoder in Lua](https://github.com/ElegantMonkey/mpv-webm)
-* [Yet another WebM encoder in Lua](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)
+* [Another WebM encoder in Lua](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)
 * [WebM encoder in Java](https://github.com/Zyin055/WebMConverter)
 * [WebM encoder in Python](https://github.com/BAXTER001/VideoNurd)
 * [WebM YouTube downloader in JavaScript](https://github.com/Kagami/wybm) ([guide in russian](https://hive.blasux.ru/webm/wybm))
@@ -66,6 +66,7 @@
 * [2ch WebM player](https://webm-sj9.rhcloud.com/), [repo](https://github.com/Karasiq/webm-tv)
 * [Another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
 * [WebM screamer detector](https://github.com/stop-scrolling/webm-project)
+* [Another WebM screamer detector](https://github.com/bushig/webmtube)
 
 #### Web nonfree
 
