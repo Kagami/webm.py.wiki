@@ -3,6 +3,7 @@
 * [Official wiki](http://wiki.webmproject.org/)
 * WebM container documentation: [\[1\]](http://www.webmproject.org/docs/container/), [\[2\]](http://wiki.webmproject.org/webm-metadata/global-metadata), [\[3\]](http://wiki.webmproject.org/webm-metadata/temporal-metadata/webvtt-in-webm)
 * [Official VP9 encoding guide](http://wiki.webmproject.org/ffmpeg/vp9-encoding-guide)
+* [Yet another official VP9 encoding guide](https://developers.google.com/media/vp9/)
 * [FFmpeg VP9 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP9)
 * [FFmpeg VP8 encoding guide](https://trac.ffmpeg.org/wiki/Encode/VP8)
 * [4chan wiki page on WebM](https://wiki.installgentoo.com/index.php/WebM)
