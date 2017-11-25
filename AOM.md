@@ -1,3 +1,5 @@
+**NO LONGER MAINTAINED**
+
 #### Tools, docs
 
 * [Builds for Windows](https://nwgat.ninja/test-driving-aomedias-av1-codec/)
