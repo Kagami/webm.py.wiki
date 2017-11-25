@@ -17,6 +17,7 @@
 * [Thread at doom9](https://forum.doom9.org/showthread.php?t=165839)
 * [Introduction into WebM/VP9 by Google](https://www.youtube.com/watch?v=K6JshvblIcM)
 * [State of multimedia support in browsers](https://gist.github.com/kodabb/cf45b66dec6e9b4b1b8f966369987cad)
+* [Subreddit about WebM software and related topics](https://www.reddit.com/r/webm/)
 
 #### WebM tools
 
