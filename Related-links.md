@@ -32,6 +32,7 @@
 * [Another WebM encoder in Perl](http://pastebin.com/xhLZtjRU)
 * [WebM encoder in Batch](https://github.com/VP8M8/WebM-Encoder-Batch) (can split input file into parts and encode them separately to speedup VP9 encoding)
 * [Another WebM encoder in Batch](http://pastebin.com/qgEVvk6D)
+* [Yet another WebM encoder in Batch](https://github.com/Cephel/4chan-webm-maker)
 * [WebM album art encoder in Batch](http://pastebin.com/EvSxDMSx)
 * [Another WebM album art encoder in Batch](http://pastebin.com/ZrFA6J29)
 * [Fit audio to limit in Bash](https://github.com/VP8M8/WebM-Auto-Audio), [analogue in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/fit-audio-to-limit)
