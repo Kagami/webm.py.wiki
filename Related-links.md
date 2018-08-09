@@ -44,6 +44,7 @@
 
 * [WebM encoder in JavaScript](https://github.com/Kagami/boram) (also embeds youtube-dl and mpv; [guide in russian](https://hive.blasux.ru/webm/boram))
 * [WebM encoder in C++](https://github.com/Compizfox/QtWebMConverter)
+* [Another WebM encoder in C++](https://github.com/rzumer/Webbum)
 * [WebM encoder in C#](https://gitgud.io/nixx/WebMConverter) ([original project](https://github.com/WebMBro/WebMConverter))
 * [Another WebM encoder in C#](https://github.com/Wsheerio/webmConverter)
 * [Yet another WebM encoder in C#](https://github.com/MasterOfWebM/WebM-Converter)
@@ -60,6 +61,7 @@
 
 #### Web
 
+* [WebM Batch script generator](https://github.com/rzumer/WebMBuilder)
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
 * [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://github.com/ccd0/4chan-x)
 * [Add WebM support to 0chan](https://github.com/Kagami/video-tools/blob/master/0chan-webm.user.js)
