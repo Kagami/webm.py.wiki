@@ -77,6 +77,7 @@
 
 * [WebM plugin for Internet Explorer](https://tools.google.com/dlpage/webmmf/)
 * [2ch WebM player](https://webmch.ru/)
+* [Another 2ch WebM player](https://webm.kinach.ga/)
 
 #### Online
 
