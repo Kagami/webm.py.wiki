@@ -13,7 +13,7 @@
 
 Read [this thread](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/1937). Summary: `-frame-parallel` should be disabled since libvpx 1.4.0. Its multithreading capabilities were removed, resulting in it becoming effectively decrepit. `-tile-columns` slightly affects output quality but it's the only mechanism in VP9 to provide multithread encoding and decoding.
 
-**UPDATE:** ffmpeg 3.3/libvpx 1.6.2 support [-row-mt option](https://groups.google.com/a/webmproject.org/forum/#!topic/codec-devel/oiHjgEdii2U) which provides better encoding parallelization.
+**UPDATE:** ffmpeg 3.3/libvpx 1.7.0 support [-row-mt option](https://groups.google.com/a/webmproject.org/forum/#!topic/codec-devel/oiHjgEdii2U) which provides better encoding parallelization.
 
 #### threads
 
