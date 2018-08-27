@@ -12,6 +12,7 @@
 * [2ch encoding guide](2ch-guide.png) (in russian)
 * [Repo and wiki with a lot of WebM-related information](https://github.com/pituz/webm-thread) (in russian)
 * [WebM FAQ](https://hive.blasux.ru/webm/s) (in russian)
+* [Wiki with some info about VP9](https://github.com/deterenkelt/Nadeshiko/wiki)
 * [Thread at 8chan with guides](https://8ch.net/webm/res/2573.html)
 * [Thread at containerchan with guides](http://containerchan.org/tb/demo/res/16.html)
 * [Thread at doom9](https://forum.doom9.org/showthread.php?t=165839)
