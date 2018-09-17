@@ -112,11 +112,6 @@
 
 #### Other
 
-* [Arista Transcoder](https://github.com/danielgtaylor/arista)
-* [QWinFF](https://github.com/qwinff/qwinff) (has VP8 preset, possible to write preset for VP9)
-* [Transmageddon](http://www.linuxrising.org/)
-* [TEncoder](http://sourceforge.net/projects/tencoder/)
-* [WinFF](http://winff.org/html_new/)
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
 * [VP8 implementations](http://wiki.webmproject.org/vp8-implementations)
 * [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork, see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2))
