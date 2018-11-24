@@ -65,6 +65,7 @@
 
 * [WebM Batch script generator](https://github.com/rzumer/WebMBuilder)
 * [Watch WebMs in Edge](https://github.com/Kagami/webmify)
+* [Watch WebMs in Safari](https://github.com/anonym2ch/safariwebmfor2ch), [similar project](https://github.com/Chupik/ThanksAbu)
 * [Show WebM title on 2ch](https://github.com/Kagami/video-tools/blob/master/webm-title.user.js), also implemented in [Dollchan Extension Tools](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools) and [4chan-x](https://github.com/ccd0/4chan-x)
 * [Add WebM support to 0chan](https://github.com/Kagami/video-tools/blob/master/0chan-webm.user.js)
 * [NPAPI VLC WebM plugin](https://wiki.videolan.org/Documentation:WebPlugin/)
@@ -72,6 +73,7 @@
 * [WebM extension for Firefox](https://addons.mozilla.org/en-US/firefox/addon/firefogg/) ([help](https://commons.wikimedia.org/wiki/Commons:Firefogg), [dev](http://firefogg.org/dev/))
 * [2ch WebM player](https://webm-sj9.rhcloud.com/), [repo](https://github.com/Karasiq/webm-tv)
 * [Another 2ch WebM player](https://github.com/ValdikSS/endless-sosuch)
+* [Yet another 2ch WebM player](https://github.com/astra1/webmchan)
 * [WebM screamer detector](https://github.com/stop-scrolling/webm-project)
 * [Another WebM screamer detector](https://github.com/bushig/webmtube)
 
