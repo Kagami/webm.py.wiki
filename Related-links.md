@@ -28,6 +28,7 @@
 * [Another WebM encoder in Python](https://github.com/magicgoose/webm-buddy)
 * [WebM encoder in Bash](https://paste.installgentoo.com/view/150c531f) (can also record screen and has GUI mode for cut/crop)
 * [Another WebM encoder in Bash](https://github.com/deterenkelt/Nadeshiko) (also has mpv wrapper)
+* [Yet another WebM encoder in Bash](https://github.com/HelpSeeker/Restricted-WebM), [similar project](https://github.com/HelpSeeker/Quality-Webm)
 * [WebM encoder in Zsh](https://github.com/pituz/webm-thread/blob/master/tools/WebMaster)
 * [WebM encoder in C#](https://github.com/CherryPerry/ffmpeg-vp9-wrap) (can also download from YouTube)
 * [WebM encoder in Perl](https://github.com/anonymous2ch/2ch-webm-resizer) (can split input file into parts and encode them separately to speedup VP9 encoding)
