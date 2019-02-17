@@ -116,6 +116,7 @@
 #### Other
 
 * [List of FFmpeg wrappers](https://trac.ffmpeg.org/wiki/Projects)
+* [SVT-VP9](https://github.com/OpenVisualCloud/SVT-VP9)
 * [VP8 implementations](http://wiki.webmproject.org/vp8-implementations)
 * [GPU-accelerated VP9 encoder](https://github.com/ittiamvpx/libvpx-1) (libvpx fork, see also [issue #2](https://github.com/ittiamvpx/libvpx/issues/2))
 * [GPU-accelerated VP8 encoder](https://github.com/Italtel-Unimi/libvpx) (libvpx fork, see also [discussion](http://comments.gmane.org/gmane.comp.multimedia.webm.devel/2551))
